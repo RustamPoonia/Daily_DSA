@@ -1,18 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="7a40b6b0-cd91-4fdc-ae2c-bc62db92fb57" name="Changes" comment="" />
+    <list default="true" id="7a40b6b0-cd91-4fdc-ae2c-bc62db92fb57" name="Changes" comment="&quot;Get some basic understanding of Binary Search and practise some questions &quot;">
+      <change afterPath="$PROJECT_DIR$/src/Arrays/Q05_Find_Last_Occurance.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Arrays/Q06_Count_Number_Appearde.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Arrays/Q07_Find_Second_Largest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6
-}]]></component>
+  <component name="Git.Settings">
+    <excluded-from-favorite>
+      <branch-storage>
+        <map>
+          <entry type="LOCAL">
+            <value>
+              <list>
+                <branch-info repo="$PROJECT_DIR$" source="main" />
+                <branch-info repo="$PROJECT_DIR$/DSA_practise" source="main" />
+              </list>
+            </value>
+          </entry>
+        </map>
+      </branch-storage>
+    </excluded-from-favorite>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="SYNC" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
   <component name="ProjectId" id="30pE5kdKko4kdgCcqnD3njpsgHw" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
@@ -21,10 +52,20 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "Application.Basic_Arrays.executor": "Run",
+    "Application.Q01_Search_Element_in_Array.executor": "Run",
+    "Application.Q01_Swap_2_elements.executor": "Run",
+    "Application.Q02_Find_Max_in_Array.executor": "Run",
+    "Application.Q04_Find_Target_Element.executor": "Run",
+    "Application.Q05_Find_Last_Occurance.executor": "Run",
+    "Application.Q06_Count_Number_Appearde.executor": "Run",
+    "Application.Q07_Find_Second_Largest.executor": "Debug",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/rusta/Desktop/Hospital-Management-System",
     "onboarding.tips.debug.path": "G:/DSA_practise/src/Main.java"
   }
 }]]></component>
@@ -37,7 +78,45 @@
       <option name="presentableId" value="Default" />
       <updated>1754315942696</updated>
     </task>
+    <task id="LOCAL-00001" summary="&quot;Get some basic understanding of arrays and practise some questions &quot;">
+      <option name="closed" value="true" />
+      <created>1754321377713</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1754321377713</updated>
+    </task>
+    <task id="LOCAL-00002" summary="&quot;Get some basic understanding of arrays and practise some questions &quot;">
+      <option name="closed" value="true" />
+      <created>1754411220211</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1754411220211</updated>
+    </task>
+    <task id="LOCAL-00003" summary="&quot;Get some basic understanding of Binary Search and practise some questions &quot;">
+      <option name="closed" value="true" />
+      <created>1756030226518</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1756030226518</updated>
+    </task>
+    <task id="LOCAL-00004" summary="&quot;Get some basic understanding of Binary Search and practise some questions &quot;">
+      <option name="closed" value="true" />
+      <created>1756030602977</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1756030602977</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="&quot;Get some basic understanding of arrays and practise some questions &quot;" />
+    <MESSAGE value="&quot;Get some basic understanding of Binary Search and practise some questions &quot;" />
+    <option name="LAST_COMMIT_MESSAGE" value="&quot;Get some basic understanding of Binary Search and practise some questions &quot;" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -46,6 +125,24 @@
           <url>file://$PROJECT_DIR$/src/Main.java</url>
           <line>11</line>
           <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/Binarysearch/Q01_Search_Element_in_Array.java</url>
+          <line>8</line>
+          <properties class="Binarysearch.Q01_Search_Element_in_Array" method="search">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/Arrays/Q07_Find_Second_Largest.java</url>
+          <line>8</line>
+          <properties class="Arrays.Q07_Find_Second_Largest" method="secondLargest">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="3" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
