@@ -4,11 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7a40b6b0-cd91-4fdc-ae2c-bc62db92fb57" name="Changes" comment="&quot;Get some basic understanding of Binary Search and practise some questions &quot;">
-      <change afterPath="$PROJECT_DIR$/src/Arrays/Q05_Find_Last_Occurance.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Arrays/Q06_Count_Number_Appearde.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Arrays/Q07_Find_Second_Largest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    <list default="true" id="7a40b6b0-cd91-4fdc-ae2c-bc62db92fb57" name="Changes" comment="&quot;practise some Advance Array questions &quot;">
+      <change afterPath="$PROJECT_DIR$/DSA_practise" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Arrays/Q10_Remove_Duplicates_From_Array.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -60,7 +58,9 @@
     "Application.Q04_Find_Target_Element.executor": "Run",
     "Application.Q05_Find_Last_Occurance.executor": "Run",
     "Application.Q06_Count_Number_Appearde.executor": "Run",
-    "Application.Q07_Find_Second_Largest.executor": "Debug",
+    "Application.Q07_Find_Second_Largest.executor": "Run",
+    "Application.Q08_Find_Sumof_Elements_In_Array.executor": "Run",
+    "Application.Q09_Check_if_Array_Is_Sorted.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "main",
@@ -110,13 +110,30 @@
       <option name="project" value="LOCAL" />
       <updated>1756030602977</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="&quot;Get some basic understanding of Binary Search and practise some questions &quot;">
+      <option name="closed" value="true" />
+      <created>1756054000973</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1756054000973</updated>
+    </task>
+    <task id="LOCAL-00006" summary="&quot;practise some Advance Array questions &quot;">
+      <option name="closed" value="true" />
+      <created>1756128151335</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1756128151335</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="&quot;Get some basic understanding of arrays and practise some questions &quot;" />
     <MESSAGE value="&quot;Get some basic understanding of Binary Search and practise some questions &quot;" />
-    <option name="LAST_COMMIT_MESSAGE" value="&quot;Get some basic understanding of Binary Search and practise some questions &quot;" />
+    <MESSAGE value="&quot;practise some Advance Array questions &quot;" />
+    <option name="LAST_COMMIT_MESSAGE" value="&quot;practise some Advance Array questions &quot;" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
