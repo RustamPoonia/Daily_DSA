@@ -11,7 +11,7 @@ public class Q02_Find_Max_in_Array {
              return -1;
          }
         int max =arr[0];
-        for(int num: arr){
+        for(int num : arr){
             if(num > max) {
                 max = num;
             }

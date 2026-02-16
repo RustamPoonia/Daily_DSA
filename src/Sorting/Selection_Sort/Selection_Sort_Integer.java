@@ -1,4 +1,4 @@
-package Selection_Sort;
+package Sorting.Selection_Sort;
 
 import java.util.Arrays;
 

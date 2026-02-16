@@ -26,7 +26,6 @@ public class Q05_Fing_Peak_Index_In_Mountain_Array {
                 end = mid;
             }
         }
-
         return mid;
     }
 }

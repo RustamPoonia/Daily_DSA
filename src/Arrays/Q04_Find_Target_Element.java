@@ -12,7 +12,6 @@ public class Q04_Find_Target_Element {
                 return  -1;
             }
             for(int num:arr){
-
                 if(num == target){
                     return num;
                 }
