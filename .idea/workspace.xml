@@ -4,10 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7a40b6b0-cd91-4fdc-ae2c-bc62db92fb57" name="Changes" comment="&quot;practise some Advance Array questions &quot;">
-      <change afterPath="$PROJECT_DIR$/DSA_practise" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Arrays/Q10_Remove_Duplicates_From_Array.java" afterDir="false" />
+    <list default="true" id="7a40b6b0-cd91-4fdc-ae2c-bc62db92fb57" name="Changes" comment="&quot;Array practise&quot;">
+      <change afterPath="$PROJECT_DIR$/src/Arrays/Medium/Q01_Find_Duplicates_in_array.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Arrays/Q13_Copy_Array_To_Another.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Arrays/Q14_Frequency_Of_Each_Element_In_Array.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Arrays/Q15_Print_Element_At_Even_Odd_Position.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DSA_practise" beforeDir="false" afterPath="$PROJECT_DIR$/DSA_practise" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DSA_practise/readme.txt" beforeDir="false" afterPath="$PROJECT_DIR$/DSA_practise/readme.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Arrays/Q12_Calculate_Sum_and_Avarage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Arrays/Q12_Calculate_Sum_and_Avarage.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,11 +44,13 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="ROOT_SYNC" value="SYNC" />
   </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
   <component name="ProjectId" id="30pE5kdKko4kdgCcqnD3njpsgHw" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -52,23 +59,50 @@
   "keyToString": {
     "ASKED_ADD_EXTERNAL_FILES": "true",
     "Application.Basic_Arrays.executor": "Run",
+    "Application.Bubble_Sort.executor": "Run",
+    "Application.Bubble_Sort_String.executor": "Run",
+    "Application.Q01_Find_Duplicates_in_array.executor": "Run",
     "Application.Q01_Search_Element_in_Array.executor": "Run",
     "Application.Q01_Swap_2_elements.executor": "Run",
     "Application.Q02_Find_Max_in_Array.executor": "Run",
+    "Application.Q02_Remove_Duplicates_From_Sorted_Array.executor": "Debug",
+    "Application.Q03_Find_Sealing_Of_The_Target_Element.executor": "Run",
+    "Application.Q03_Reverse_an_array.executor": "Run",
+    "Application.Q04_Find_First_Last_Occurance_Of_Number.executor": "Run",
     "Application.Q04_Find_Target_Element.executor": "Run",
     "Application.Q05_Find_Last_Occurance.executor": "Run",
+    "Application.Q05_Fing_Peak_Index_In_Mountain_Array.executor": "Run",
     "Application.Q06_Count_Number_Appearde.executor": "Run",
     "Application.Q07_Find_Second_Largest.executor": "Run",
     "Application.Q08_Find_Sumof_Elements_In_Array.executor": "Run",
     "Application.Q09_Check_if_Array_Is_Sorted.executor": "Run",
+    "Application.Q11_Count_Even_and_Odd_Number.executor": "Run",
+    "Application.Q12_Calculate_Sum_and_Avarage.executor": "Run",
+    "Application.Q13_Copy_Array_To_Another.executor": "Run",
+    "Application.Q15_Print_Element_At_Even_Odd_Position.executor": "Run",
+    "Application.Selection_Sort_Integer.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/rusta/Desktop/Hospital-Management-System",
-    "onboarding.tips.debug.path": "G:/DSA_practise/src/Main.java"
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "G:/DSA_practise/src/Main.java",
+    "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.25557.131" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -77,6 +111,10 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1754315942696</updated>
+      <workItem from="1759685508877" duration="2533000" />
+      <workItem from="1759829145372" duration="2833000" />
+      <workItem from="1759906147821" duration="1851000" />
+      <workItem from="1759930439650" duration="43000" />
     </task>
     <task id="LOCAL-00001" summary="&quot;Get some basic understanding of arrays and practise some questions &quot;">
       <option name="closed" value="true" />
@@ -126,14 +164,52 @@
       <option name="project" value="LOCAL" />
       <updated>1756128151335</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="&quot;practise Binary Search &quot;">
+      <option name="closed" value="true" />
+      <created>1760325229531</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1760325229531</updated>
+    </task>
+    <task id="LOCAL-00008" summary="&quot;practise Binary Search &quot;">
+      <option name="closed" value="true" />
+      <created>1760325510989</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1760325510989</updated>
+    </task>
+    <task id="LOCAL-00009" summary="&quot;Sorting practise&quot;">
+      <option name="closed" value="true" />
+      <created>1760383116561</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1760383116561</updated>
+    </task>
+    <task id="LOCAL-00010" summary="&quot;Array practise&quot;">
+      <option name="closed" value="true" />
+      <created>1771234344020</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1771234344020</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="&quot;Get some basic understanding of arrays and practise some questions &quot;" />
     <MESSAGE value="&quot;Get some basic understanding of Binary Search and practise some questions &quot;" />
     <MESSAGE value="&quot;practise some Advance Array questions &quot;" />
-    <option name="LAST_COMMIT_MESSAGE" value="&quot;practise some Advance Array questions &quot;" />
+    <MESSAGE value="&quot;practise Binary Search &quot;" />
+    <MESSAGE value="&quot;Sorting practise&quot;" />
+    <MESSAGE value="&quot;Array practise&quot;" />
+    <option name="LAST_COMMIT_MESSAGE" value="&quot;Array practise&quot;" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -160,6 +236,42 @@
             <option name="WATCH_EXIT" value="false" />
           </properties>
           <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/Binarysearch/Q04_Find_First_Last_Occurance_Of_Number.java</url>
+          <line>15</line>
+          <properties class="Binarysearch.Q04_Find_First_Last_Occurance_Of_Number" method="search">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/Sorting/Bubble_Sort_String.java</url>
+          <line>10</line>
+          <properties class="Sorting.Bubble_Sort_String" method="sort">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/Sorting/Selection_Sort/Selection_Sort_Integer.java</url>
+          <line>10</line>
+          <properties class="Sorting.Selection_Sort.Selection_Sort_Integer" method="sort">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/Binarysearch/Q02_Remove_Duplicates_From_Sorted_Array.java</url>
+          <line>6</line>
+          <properties class="Binarysearch.Q02_Remove_Duplicates_From_Sorted_Array" method="removeDuplicates">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="8" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
