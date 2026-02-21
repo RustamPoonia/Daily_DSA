@@ -14,13 +14,18 @@ public class Q14_Frequency_Of_Each_Element_In_Array {
             System.out.println("Array length is 0");
             return;
         }
-        for(int i =0 ; i<arr.length ; i++){
-            if(i == 0 || arr[i] < arr[i-1]){
-
+        int count = 1;
+        for(int i =1 ; i<arr.length ; i++){
+            if(arr[i] == arr[i-1]){
+                count ++;
             }
-
-
+            else {
+                System.out.println("Frequency of :"+arr[i-1]+" ="+count);
+                count = 1;
+            }
         }
+        System.out.println("Frequency of :"+arr[arr.length-1]+" ="+count);
+
     }
 }
 

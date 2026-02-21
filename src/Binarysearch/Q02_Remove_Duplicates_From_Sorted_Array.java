@@ -7,10 +7,10 @@ public class Q02_Remove_Duplicates_From_Sorted_Array {
     public static int removeDuplicates(int[] arr){
         int rd=0;
 
-        for(int i=1;i<arr.length;i++){
+        for(int i =0 ; i<arr.length ;i++){
             if(arr[rd] != arr[i]){
                 rd++;
-                arr[rd] =arr[i];
+                arr[rd] = arr[i];
             }
         }
         return rd+1;
@@ -21,10 +21,8 @@ public class Q02_Remove_Duplicates_From_Sorted_Array {
 
         int rd = removeDuplicates(arr);
 
-        System.out.print("[");
-        for(int i=0;i<rd;i++) {
-            System.out.print(arr[i] +",");
+        for(int i = 0; i<rd ; i++ ){
+            System.out.println(arr[i]);
         }
-        System.out.print("]");
     }
 }

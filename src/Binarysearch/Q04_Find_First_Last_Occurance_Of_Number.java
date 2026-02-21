@@ -5,12 +5,13 @@ import java.util.Arrays;
 public class Q04_Find_First_Last_Occurance_Of_Number {
     public static void main(String[] args){
         int[] arr ={5,7,7,7,8,8,10};
-        int target = 11;
+        int target = 7;
         int[] index = new int[2];
         index[0] = search(arr, target , true );
         index[1] = search(arr, target , false );
 
         System.out.println(Arrays.toString(index));
+//        System.out.println("Frequency of :"+target+" :"+);
     }
 
     public static int search(int[] arr , int target , boolean findStartIndex){
